@@ -1,0 +1,9 @@
+{
+	"format_version": "1.20.1",
+	"credit": "Made with Blockbench",
+	"parent": "item/generated",
+	"textures": {
+		"1": "bambiniomod:item/relic.json",
+		"particle": "bambiniomod:item/relic.json"
+	}
+}
